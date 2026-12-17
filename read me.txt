@@ -1,0 +1,11 @@
+Chapter 3 organizes the remote sensing benchmark landscape into a two-level taxonomy.
+Single-task benchmarks are reviewed across six task families — scene classification,
+object detection, pixel-level segmentation (semantic and instance), change detection,
+object tracking, and spatial discrimination and language cognition — recording for each
+the prediction and annotation targets, standard metrics, and protocol caveats.
+Multi-task benchmarks are classified by organizational granularity: dataset-level
+assembly, sample-level coupling, and test-item-level evaluation. A six-dimensional
+closed-loop framework (fixed splits, public baselines, public evaluation code, blind
+testing, out-of-domain testing, and version updating) is then applied to every listed
+resource, separating the low-cost elements that are already near saturation from the
+scarce ones that actually determine reproducibility.
